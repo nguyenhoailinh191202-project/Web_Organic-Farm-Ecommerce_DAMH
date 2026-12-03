@@ -545,12 +545,4 @@ Sau khi chạy `php artisan migrate --seed`, có thể đăng nhập bằng các
 
 > **Lưu ý:** `php artisan migrate:fresh --seed` sẽ xóa toàn bộ bảng và dữ liệu hiện có trước khi tạo lại. Chỉ dùng lệnh này khi có chủ đích làm mới database local.
 
-## Thành viên thực hiện
 
-| Họ và tên | Đóng góp chính |
-| --- | --- |
-| Nguyễn Hoài Linh | Khởi tạo ứng dụng, tích hợp API, xác thực và RBAC. |
-| Ngô Gia Bảo | Cơ sở dữ liệu, danh mục, truy xuất QR, đơn hàng và kho FEFO/Flash Sale. |
-| Lê Minh Quân | Tích hợp ApiPay, Goong Maps và chức năng khách hàng. |
-| Nguyễn Vũ Anh Khoa | Layout, điều hướng và chức năng quản lý nông trại. |
-| Lê Minh Tài | Trang cửa hàng, danh mục, câu chuyện thương hiệu, giao hàng và khiếu nại. |
